@@ -1,4 +1,5 @@
 # Wiki for Office Booking
+### General Booking Rules
 
 ### Business Rules
 * Only possible to book seats for the next day, booking opens at 4 PM
