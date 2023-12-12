@@ -1,12 +1,16 @@
 # Wiki for Office Booking
-### General Booking Rules
+### Business Rules that need to be implemented in this phase:
+* Only possible to book seats for the next day
+* One person can only book a seat for him/herself, and has the right to delete the booking by the own person.
+* Once this seat is taken, then it can't be booked by another person.
+* The person information will not be store in the database until him/she once books a seat.
 
-### Business Rules
-* Only possible to book seats for the next day, booking opens at 4 PM
+### Business Rules for next phase:
+* booking opens at 4 PM
 * Deadline to cancel booking at 10 PM
 * Deadline to register arrival at 9 AM
   * Tablet in the office with admin login for registration
   * Automatic cancellation at 9 AM for spots with unconfirmed arrivals
   * Wall of shame if you don't show up or cancel too late
-* User who has booked a seat is visible, possibility to contact the person if needed
+* User who has booked a seat is visible, possibility to contact the person if needed 
 * Captcha
