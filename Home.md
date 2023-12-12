@@ -14,4 +14,4 @@
   * Automatic cancellation at 9 AM for spots with unconfirmed arrivals
   * Wall of shame if you don't show up or cancel too late, can be forbidden to book for next day. 
 * User who has booked a seat is visible, possibility to contact the person if needed 
-* Captcha
+
