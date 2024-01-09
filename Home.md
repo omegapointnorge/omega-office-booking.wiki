@@ -1,8 +1,8 @@
 # Wiki for Office Booking
 ### Business Rules that need to be implemented in this phase:
-* Only possible to book seats for the next day for logging user
-* One person can only book a seat for him/herself(show a warning?), and has the right to delete the booking by the own person.
-* Once this seat is taken, then it can't be booked by another person.
+* Only possible to book seats for the next day for logging user.( Done)
+* One user has the right to delete the booking by the own person.( Done)
+* Once this seat is taken, then it can't be booked by another person.( Done)
 * The person information will not be store in the database until him/she once books a seat.( Done)
 * Captcha
 
