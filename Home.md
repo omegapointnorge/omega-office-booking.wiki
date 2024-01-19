@@ -21,4 +21,6 @@ Question: 1 .Shall we have two overviews, a overview of the seats for current da
 3. Guid for entra ID identifier.
 4. Coming new event, like courses which will take all the seats? shall we show this information?
 
-
+### Considerations for frontend restructuring:
+* Utilities folder?
+* Folder structure of a component. Where/how to place css and lower level components?
