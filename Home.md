@@ -13,15 +13,15 @@
 
 ### Business Rules/features for next phase:
 #
-0. More room should be in the map(Sales room, )
+0. More room should be in the map(Sales room)
 1. Mobile usage? 
 2. check in(wall of shame)
-3. Captcha, avoid scripting for booking, set same origin
+3. Captcha, avoid scripting, set same origin
 4. Admin page for event booking: Chosen dates can be shown in a calender, and admin user can chose which room to book. when a specific room was taken then all the seats should be unavailable.
 4. Admin page for a single seat booking: Chosen dates can be shown in a calender, and admin user can chose which seat to book. When a specific seat was taken then it should be unavailable until someone open it again.
 5. Automatic cancellation at 9 AM for spots with unconfirmed arrivals?
 6. Ipad in the office for registration for check in?
-7. Wall of shame if you don't show up or cancel too late, can be forbidden to book for next day. 
+7. Wall of shame if you don't show up or cancel too late, can be forbidden to book for next day(week). 
 8. Random seat, waiting list. 
 9. booking for part of the day
 10. Default showing date should be swifted  15.30
