@@ -11,7 +11,8 @@
 * no cancel booking deadline. 
 * User who has booked a seat is visible with name.
 
-Good to have:
+### Business Rules/features for next phase:
+#
 0. More room should be in the map(Sales room, )
 1. Mobile usage? 
 2. check in(wall of shame)
