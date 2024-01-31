@@ -1,5 +1,5 @@
 # Wiki for Office Booking
-### Business Rules that need to be implemented in this phase:
+### Business Rules that need to be implemented in this phase (25 Jan 2024):
 * Only possible to book seats for the next day for logging user.( Done)
 * One user has the right to delete the booking by the own person.( Done)
 * Once this seat is taken, then it can't be booked by another person.( Done)
