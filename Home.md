@@ -14,6 +14,7 @@
 ### Business Rules/features for next phase:
 #
 0. Admin page for event booking: Chosen dates can be shown in a calendar, and admin user can chose which room to book. when a specific room was taken then all the seats should be unavailable. When a specific seat was taken then it should be unavailable until someone open it again. 
+0. Admin user can use calendar to book longer time for a seat
 1. Captcha, avoid scripting 
 2. More room should be in the map(Sales room), and Sales person should have default booked place, unless they cancel the booking for those day
 3. Mobile usage? 
