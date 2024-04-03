@@ -24,7 +24,13 @@
 7. Wall of shame if you don't show up or cancel too late, can be forbidden to book for next day(week). 
 8. Random seat, waiting list. 
 9. booking for part of the day
-10. Default showing date should be swifted  15.30
+10. Default showing date should be swifted  15
+
+### updated Business Rules(3 April 2024):
+"The sales room should be off-limits so no spaces can be booked here.
+The room where Marie and Christian were sitting now has 3 available spaces that can be included in the office booking.
+This room is reserved for the Imatis team every Friday.
+Every other Wednesday, the chiropractor comes, so the room is reserved." 
 
 Technical improvement:
 .net 8
